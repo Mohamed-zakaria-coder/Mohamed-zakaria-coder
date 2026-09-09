@@ -278,7 +278,7 @@ exploring modern web development practices.
 
 ---
 
-## 📊 Github Stats
+## 📊 GitHub Public Stats
 <p align="left">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamed-zakaria-coder&theme=synthwave" />
 </p>
