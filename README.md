@@ -159,7 +159,7 @@ exploring modern web development practices.
 </table>
 
 
-### Backend
+### Backend & API
 <table>
   <tr>
     <td align="center" width="80">
@@ -178,6 +178,13 @@ exploring modern web development practices.
         </picture>
       </a>
       <br/>Express
+    </td>
+    <td align="center" width="80">
+      <a href="https://trpc.io/" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/trpc/2596BE"
+             width="40" height="40" alt="tRPC"/>
+      </a>
+      <br/>tRPC
     </td>
   </tr>
 </table>
@@ -222,6 +229,8 @@ exploring modern web development practices.
     </td>
   </tr>
 </table>
+
+
 
 ### Tools
 <table>
