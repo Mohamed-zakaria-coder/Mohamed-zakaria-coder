@@ -22,7 +22,7 @@
 <br />
 
 <div align="center">
-  <strong>Building clean, responsive, and intuitive interfaces with React & Next.js.</strong>
+   <strong>Building clean, responsive, and intuitive web applications with React & Next.js.</strong>
 </div>
 
 <br />
