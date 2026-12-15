@@ -44,19 +44,16 @@ exploring modern web development practices.
 
 ---
 
+
 ## 💡 Quick Links & Contact
 
-| 🔗 Resource     | Link |
-|-----------------|------|
-| 👨‍💻 Portfolio   | [![Portfolio](https://img.shields.io/badge/Portfolio-View-blue?style=for-the-badge)](https://mohamed-zakaria-coder.github.io/Portfolio/) |
-| 📫 Email        | [![Email](https://img.shields.io/badge/Email-Send-green?style=for-the-badge)](mailto:mohamed.zakaria.dev98@gmail.com) |
-| 📄 Resume       | [![Resume](https://img.shields.io/badge/Resume-View-orange?style=for-the-badge)](https://docs.google.com/document/d/1Tflv3V45Y2Qh-iBjI84gM-97kG6AkkTX7qaOmE6HlJk/edit?usp=sharing) |
+| 🔗 Resource | Link |
+|:--|:--|
+| 👨‍💻 Portfolio | [![Portfolio](https://img.shields.io/badge/Visit-Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohamed-zakaria-coder.github.io/Portfolio/) |
+| 📄 Resume | [![Resume](https://img.shields.io/badge/View-Resume-EA580C?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/1Tflv3V45Y2Qh-iBjI84gM-97kG6AkkTX7qaOmE6HlJk/edit?usp=sharing) |
+| 🔗 LinkedIn | [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-zakaria-b75750275/) |
+| 📫 Email | [![Email](https://img.shields.io/badge/Send-Email-16A34A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamed.zakaria.dev98@gmail.com) |
 
----
-
-## 🔗 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-zakaria-b75750275/)
 
 ---
 
