@@ -49,7 +49,7 @@ exploring modern web development practices.
 
 | 🔗 Resource | Link |
 |:--|:--|
-| 👨‍💻 Portfolio | [![Portfolio](https://img.shields.io/badge/Visit-Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohamed-zakaria-coder.github.io/Portfolio/) |
+| 👨‍💻 Portfolio | [![Portfolio](https://img.shields.io/badge/Visit-Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-eosin-nu.vercel.app/) |
 | 📄 Resume | [![Resume](https://img.shields.io/badge/View-Resume-EA580C?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/1Tflv3V45Y2Qh-iBjI84gM-97kG6AkkTX7qaOmE6HlJk/edit?usp=sharing) |
 | 🔗 LinkedIn | [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-zakaria-b75750275/) |
 | 📫 Email | [![Email](https://img.shields.io/badge/Send-Email-16A34A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamed.zakaria.dev98@gmail.com) |
