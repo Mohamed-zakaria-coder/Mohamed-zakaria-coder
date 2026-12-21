@@ -278,15 +278,17 @@ exploring modern web development practices.
 <br/>
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamed-zakaria-coder&theme=synthwave" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Languages by repository" />
 </p>
 
 
 ---
 
 ## 📊 GitHub Public Stats
+These cards are generated from public GitHub data and refreshed weekly by GitHub Actions.
+
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamed-zakaria-coder&theme=synthwave" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub public stats" />
 </p>
 
 
