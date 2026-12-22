@@ -284,7 +284,7 @@ exploring modern web development practices.
 
 ---
 
-## 📊 GitHub Public Stats
+## 📊 GitHub Stats
 <p align="left">
   <img height="175" src="https://streak-stats.demolab.com/?user=mohamed-zakaria-coder&theme=synthwave" alt="GitHub Streak" />
 </p>
