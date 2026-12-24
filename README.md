@@ -1,10 +1,8 @@
 <div align="center">
   
-  ![header](https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:7B2FF7&height=180&section=header&text=Mohamed%20Zakaria&fontSize=40&fontColor=ffffff)
+  ![Mohamed Zakaria — Frontend-Focused Full-Stack Developer](https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:7B2FF7&height=180&section=header&text=Mohamed%20Zakaria&fontSize=40&fontColor=ffffff)
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=4000&color=20E3B2&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+a+Web+Developer;React+%7C+Next.js+%7C+Node.js;Passionate+about+UI+%26+UX" alt="Typing SVG" />
-</a>
+  <img src="https://readme-typing-svg.demolab.com?size=24&duration=4000&color=20E3B2&center=true&vCenter=true&width=720&lines=Hi+👋,+I'm+a+Frontend-Focused+Full-Stack+Developer;MERN+Stack+%7C+React+%7C+Next.js+%7C+Node.js;Passionate+about+clean+UI+%26+UX" alt="Typing SVG" />
 
 </div>
 
@@ -12,10 +10,10 @@
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/💻_Coding-Frontend-green?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/🌐_Web-Developer-blue?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/⚡_Learning-Next.js-purple?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/🛠️_Backend-Node.js-success?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/💻_Frontend-Developer-green?style=for-the-badge&logo=html5&logoColor=white" alt="Frontend Developer" />
+  <img src="https://img.shields.io/badge/🧩_MERN-Stack-blue?style=for-the-badge&logo=mongodb&logoColor=white" alt="MERN Stack" />
+  <img src="https://img.shields.io/badge/⚡_Next.js-purple?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/🛠️_Node.js-success?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
 
 </div>
 
@@ -32,15 +30,9 @@
 
 ## 👨‍💻 About Me
 
-I'm Mohamed Zakaria, a Frontend / MERN Stack Developer focused on building
-responsive, performant, and user-friendly web applications.
+I'm Mohamed Zakaria, a Frontend-Focused Full-Stack Developer. I build responsive, performant, and intuitive web applications with React, Next.js, and TypeScript, and I work across the backend with Node.js, Express, MongoDB, and PostgreSQL — including the MERN stack.
 
-I primarily work with React, Next.js, JavaScript, and modern frontend
-technologies, while also developing my backend skills with Node.js,
-Express, MongoDB, and Mongoose.
-
-I'm continuously improving my skills by building real-world projects and
-exploring modern web development practices.
+I'm continuously improving my skills by building real-world full-stack projects and exploring modern web development practices.
 
 ---
 
@@ -211,13 +203,6 @@ exploring modern web development practices.
       <br/>PostgreSQL
     </td>
     <td align="center" width="80">
-      <img src="https://cdn.simpleicons.org/databricks"
-           width="40" height="40" alt="SQL"/>
-      <br/>SQL
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="80">
       <a href="https://orm.drizzle.team/" target="_blank" rel="noreferrer">
         <img src="https://cdn.simpleicons.org/drizzle"
              width="40" height="40" alt="Drizzle ORM"/>
@@ -277,10 +262,15 @@ exploring modern web development practices.
 
 <br/>
 
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamed-zakaria-coder&theme=synthwave" />
-</p>
+---
 
+<br/>
+
+<div align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamed-zakaria-coder&theme=synthwave" alt="Repositories per language for mohamed-zakaria-coder" />
+</div>
+
+<br/>
 
 ---
 
@@ -289,4 +279,6 @@ exploring modern web development practices.
   <img height="175" src="https://streak-stats.demolab.com/?user=mohamed-zakaria-coder&theme=synthwave" alt="GitHub Streak" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:7B2FF7&height=140&section=footer" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:7B2FF7&height=140&section=footer" alt="Decorative footer wave" />
+</div>
