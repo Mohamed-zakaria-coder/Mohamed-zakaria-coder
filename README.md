@@ -2,7 +2,7 @@
   
   ![Mohamed Zakaria — Frontend-Focused Full-Stack Developer](https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:7B2FF7&height=180&section=header&text=Mohamed%20Zakaria&fontSize=40&fontColor=ffffff)
 
-  <img src="https://readme-typing-svg.demolab.com?size=24&duration=4000&color=20E3B2&center=true&vCenter=true&width=720&lines=Hi+👋,+I'm+a+Frontend-Focused+Full-Stack+Developer;MERN+Stack+%7C+React+%7C+Next.js+%7C+Node.js;Passionate+about+clean+UI+%26+UX" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=4000&color=20E3B2&center=true&vCenter=true&width=720&lines=Hi+👋,+I'm+a+Frontend-Focused+Full-Stack+Developer;MERN+Stack+%7C+React+%7C+Next.js+%7C+Node.js;Passionate+about+clean+UI+%26+UX" alt="Typing SVG" />
 
 </div>
 
